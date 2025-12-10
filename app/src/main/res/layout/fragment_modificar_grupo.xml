@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/colorfondo"
+    tools:context=".Ajustes">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/iconMenu"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@drawable/outline_arrow_back_24"
+            android:contentDescription="Menú" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Modificar Grupo"
+            android:textColor="@color/white"
+            android:textSize="30sp"
+            android:layout_gravity="center"
+            android:textStyle="bold" />
+    </FrameLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/beige_content_background"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+
+
+            <EditText
+                android:id="@+id/editClaveAsignatura"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:hint="Clave Asignatura"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+
+                android:layout_marginTop="12dp"/>
+
+            <EditText
+                android:id="@+id/editTextNombreAsignatura"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:hint="Nombre"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:layout_marginTop="12dp"/>
+
+            <EditText
+                android:id="@+id/editTextPeriodo"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:hint="Periodo"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:layout_marginTop="12dp"/>
+
+            <EditText
+                android:id="@+id/editTextCarrera"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:hint="Carrera"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:layout_marginTop="15dp"/>
+
+            <!-- Estado -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/reg_estado_layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Estado"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+                android:layout_marginTop="15dp">
+
+                <AutoCompleteTextView
+                    android:id="@+id/reg_estadoAsignatura"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:inputType="none"
+                    android:focusable="false"
+                    android:clickable="true"
+
+                    android:overScrollMode="ifContentScrolls"
+                    android:layout_marginBottom="12dp"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <Button
+                android:id="@+id/buttonActualizarAsignatira"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="Actualizar"
+                android:backgroundTint="@color/colorBotones"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textAllCaps="false"
+                android:layout_marginTop="25dp"
+                android:layout_marginBottom="16dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

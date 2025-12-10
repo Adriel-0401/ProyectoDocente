@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#063B59"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#FFFFFF"
+        android:padding="24dp"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="4dp">
+
+        <!-- Título -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Agregar Horario"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#063B59"
+            android:gravity="center"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Día -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Día:"
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:layout_marginBottom="8dp" />
+
+        <Spinner
+            android:id="@+id/spinner_dia"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:paddingStart="12dp"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Hora de inicio -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hora de inicio:"
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="20dp">
+
+            <EditText
+                android:id="@+id/et_inicio"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:hint="HH:MM"
+                android:inputType="time"
+                android:focusable="false"
+                android:clickable="true"
+                android:padding="12dp"
+                 />
+
+            <Button
+                android:id="@+id/btn_seleccionar_inicio"
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:text="Elegir"
+                android:layout_marginStart="12dp"
+                android:paddingHorizontal="16dp"
+                android:backgroundTint="#063B59"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+
+        <!-- Hora de fin -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hora de fin:"
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="20dp">
+
+            <EditText
+                android:id="@+id/et_fin"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:hint="HH:MM"
+                android:inputType="time"
+                android:focusable="false"
+                android:clickable="true"
+                android:padding="12dp" />
+
+            <Button
+                android:id="@+id/btn_seleccionar_fin"
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:text="Elegir"
+                android:layout_marginStart="12dp"
+                android:paddingHorizontal="16dp"
+                android:backgroundTint="#063B59"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+
+        <!-- Aula -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Aula:"
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/et_aula"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Ej: A-101, Lab-3"
+            android:inputType="text"
+            android:padding="12dp"
+
+            android:layout_marginBottom="30dp" />
+
+        <!-- Botón Guardar -->
+        <Button
+            android:id="@+id/btn_guardar_horario"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Guardar Horario"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:backgroundTint="#063B59"
+            android:textColor="#FFFFFF"
+            android:letterSpacing="0.1" />
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/navprincipal"
+    app:startDestination="@id/login">
+
+    <fragment
+        android:id="@+id/splash"
+        android:name="com.itsoeh.pcadriel.isicheck_docente.Splash"
+        android:label="fragment_splash"
+        tools:layout="@layout/fragment_splash" />
+    <fragment
+        android:id="@+id/login"
+        android:name="com.itsoeh.pcadriel.isicheck_docente.Login"
+        android:label="fragment_login"
+        tools:layout="@layout/fragment_login" >
+        <action
+            android:id="@+id/action_login_to_olvidoContrasena"
+            app:destination="@id/olvidoContrasena" />
+
+
+        <action android:id="@+id/action_login_to_registrarte"
+        app:destination="@id/registrarte"/>
+        <action
+            android:id="@+id/action_login_to_menu"
+            app:destination="@id/menu" />
+
+    </fragment>
+    <fragment
+        android:id="@+id/olvidoContrasena"
+        android:name="com.itsoeh.pcadriel.isicheck_docente.OlvidoContrasena"
+        android:label="fragment_olvido_contrasena"
+        tools:layout="@layout/fragment_olvido_contrasena" >
+        <action
+            android:id="@+id/action_olvidoContrasena_to_nuevaContrasena"
+            app:destination="@id/nuevaContrasena" />
+    </fragment>
+    <fragment
+        android:id="@+id/registrarte"
+        android:name="com.itsoeh.pcadriel.isicheck_docente.Registrarte"
+        android:label="fragment_registrarte"
+        tools:layout="@layout/fragment_registrarte"
+
+        >
+        <action
+            android:id="@+id/action_registrarte_to_login"
+            app:destination="@id/login" />
+    </fragment>
+    <fragment
+        android:id="@+id/nuevaContrasena"
+        android:name="com.itsoeh.pcadriel.isicheck_docente.nuevaContrasena"
+        android:label="fragment_nueva_contrasena"
+        tools:layout="@layout/fragment_nueva_contrasena" >
+        <action
+            android:id="@+id/action_nuevaContrasena_to_login"
+            app:destination="@id/login" />
+    </fragment>
+    <fragment
+        android:id="@+id/perfil"
+        android:name="com.itsoeh.pcadriel.isicheck_docente.Perfil"
+        android:label="fragment_perfil"
+        tools:layout="@layout/fragment_perfil" >
+        <action
+            android:id="@+id/action_perfil_to_menu"
+            app:destination="@id/menu" />
+    </fragment>
+    <fragment
+        android:id="@+id/menu"
+        android:name="com.itsoeh.pcadriel.isicheck_docente.Menu"
+        android:label="fragment_menu"
+        tools:layout="@layout/fragment_menu" >
+        <action
+            android:id="@+id/action_menu_to_misClases"
+            app:destination="@id/misClases" />
+        <action
+            android:id="@+id/action_menu_to_ajustes"
+            app:destination="@id/ajustes" />
+        <action
+            android:id="@+id/action_menu_to_login"
+            app:destination="@id/login" />
+        <action
+            android:id="@+id/action_menu_to_perfil"
+            app:destination="@id/perfil" />
+    </fragment>
+    <fragment
+        android:id="@+id/misClases"
+        android:name="com.itsoeh.pcadriel.isicheck_docente.MisClases"
+        android:label="fragment_mis_clases"
+        tools:layout="@layout/fragment_mis_clases" >
+
+        <!-- ESTA ES LA ACCIÓN QUE AÑADÍ -->
+        <action
+            android:id="@+id/action_misClases_to_asistencia"
+            app:destination="@id/asistencia" />
+        <action
+            android:id="@+id/action_misClases_to_modificar_grupo"
+            app:destination="@id/modificar_grupo" />
+
+        <action
+            android:id="@+id/action_misClases_to_notificaciones"
+            app:destination="@id/notificaciones" />
+        <action
+            android:id="@+id/action_misClases_to_pase_lista"
+            app:destination="@id/pase_lista" />
+        <action
+            android:id="@+id/action_misClases_to_crear_clase"
+            app:destination="@id/crear_clase" />
+
+    </fragment>
+    <fragment
+        android:id="@+id/asistencia"
+        android:name="com.itsoeh.pcadriel.isicheck_docente.Asistencia"
+        android:label="fragment_asistencia"
+        tools:layout="@layout/fragment_asistencia" />
+    <fragment
+        android:id="@+id/ajustes"
+        android:name="com.itsoeh.pcadriel.isicheck_docente.Ajustes"
+        android:label="fragment_ajustes"
+        tools:layout="@layout/fragment_ajustes" />
+    <fragment
+        android:id="@+id/modificar_grupo"
+        android:name="com.itsoeh.pcadriel.isicheck_docente.modificar_grupo"
+        android:label="fragment_modificar_grupo"
+        tools:layout="@layout/fragment_modificar_grupo" />
+    <fragment
+        android:id="@+id/pase_lista"
+        android:name="com.itsoeh.pcadriel.isicheck_docente.listar_estudiantes"
+        android:label="fragment_listar_estudiantes"
+        tools:layout="@layout/fragment_pase_lista" />
+    <fragment
+        android:id="@+id/notificaciones"
+        android:name="com.itsoeh.pcadriel.isicheck_docente.notificaciones"
+        android:label="fragment_notificaciones"
+        tools:layout="@layout/fragment_notificaciones" />
+    <fragment
+        android:id="@+id/crear_clase"
+        android:name="com.itsoeh.pcadriel.isicheck_docente.crear_clase"
+        android:label="fragment_crear_clase"
+        tools:layout="@layout/fragment_crear_clase" />
+</navigation>

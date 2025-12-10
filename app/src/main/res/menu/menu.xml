@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    >
+
+    <item
+        android:id="@+id/lateral_opcion1"
+        android:title=" Mi Perfil"
+        android:icon="@drawable/ic_usuario"
+        />
+
+    <item
+        android:id="@+id/latelal_opcion2"
+        android:title="Clases"
+        android:icon="@drawable/ic_clases"
+        />
+    <item
+        android:id="@+id/lateral_opcion4"
+        android:title="Ajustes"
+        android:icon="@drawable/ic_acercade"
+        />
+
+    <item
+        android:id="@+id/lateral_opcion5"
+        android:title="Salir"
+        android:icon="@drawable/ic_salir"
+        />
+</menu>

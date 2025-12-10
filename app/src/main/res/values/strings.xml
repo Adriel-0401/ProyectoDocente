@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ISICheck-DOCENTE</string>
+
+    <!-- Añadido para DrawerLayout -->
+    <string name="navigation_drawer_open">Abrir menú</string>
+    <string name="navigation_drawer_close">Cerrar menú</string>
+    <string-array name="genero">
+        <item>Hombre</item>
+        <item>Mujer</item>
+    </string-array>
+
+    <string-array name="estado">
+        <item>Inactivo</item>
+        <item>Activo</item>
+
+    </string-array>
+
+
+    <string-array name="grado">
+        <item>Licenciado</item>
+        <item>Ingeniero</item>
+        <item>Maestro</item>
+        <item>Maestra</item>
+        <item>Doctor</item>
+        <item>Doctora</item>
+    </string-array>
+
+    <string-array name="Carrera">
+        <item>ISIC</item>
+        <item>TICS</item>
+        <item>IGE</item>
+    </string-array>
+
+    <string-array name="Periodo">
+        <item>Agosto-Diciembre</item>
+        <item>Enero-junio</item>
+        <item>Julio-Agosto</item>
+    </string-array>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
